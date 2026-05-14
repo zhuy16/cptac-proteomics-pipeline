@@ -9,7 +9,7 @@ description = "Clinical proteomics pipeline for CPTAC LUAD and BRCA cohorts"
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [
-  { name = "Your Name", email = "you@example.com" }
+  { name = "Yunhua Zhu", email = "zzhonghua@gmail.com" }
 ]
 dependencies = [
   "cptac>=1.5.14",
