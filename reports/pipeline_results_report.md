@@ -181,14 +181,25 @@ Both strategies use `keepX = 20` features per component, 2 DIABLO components. Pa
 
 ![LUAD DIABLO Loading Plot](../outputs/figures/luad_diablo_loading.png)
 
-*Top survival-predictive proteins in LUAD:*
-- **AKR1B10** (aldose reductase) — oxidative stress adaptation; elevated in poor-survival tumours
-- **TIMP1** (MMP inhibitor) — tumour microenvironment remodelling; high expression marks aggressive disease
-- **ERO1A** (ER oxidoreductase) — hypoxia response and protein folding stress
-- **G6PD** (pentose phosphate pathway) — metabolic reprogramming; fuels biosynthesis under hypoxia
-- **CTSH** (cathepsin H, lysosomal protease) — the sole feature enriched in survivors; possible tumour-suppressive role
+*Top survival-predictive proteins in LUAD (Component 1, Strategy A — highest loadings in bold):*
 
-*Together these point to a metabolic + ECM-remodelling signature dominating LUAD survival.*
+**Poor-survival / high-risk enriched:**
+- **AKR1B10** (aldo-keto reductase family 1 member B10) — detoxifies reactive carbonyls from lipid peroxidation; consistently overexpressed in NSCLC and hepatocellular carcinoma, promotes resistance to oxidative stress and is mechanistically linked to worse prognosis
+- **TIMP1** (tissue inhibitor of metalloproteinases 1) — paradoxically, high tumour TIMP1 correlates with poor survival in NSCLC; it signals through CD63/β1-integrin to activate PI3K/Akt pro-survival pathways independently of its MMP-inhibitory function
+- **ERO1A** (endoplasmic reticulum oxidoreductase 1 alpha) — a key ER hypoxia-response enzyme; overexpression activates the unfolded-protein response and promotes HIF-1α–driven angiogenesis, both hallmarks of aggressive lung adenocarcinoma
+- **G6PD** (glucose-6-phosphate dehydrogenase) — rate-limiting enzyme of the pentose phosphate pathway; upregulated under hypoxia to supply NADPH for reductive biosynthesis and ROS detoxification, supporting rapid tumour growth
+- **CBR3** (carbonyl reductase 3) — an NADPH-dependent reductase that inactivates reactive lipid aldehydes; overexpression in NSCLC is associated with anthracycline resistance via reduction of drug quinone intermediates
+- **KRT17** (keratin 17) — intermediate filament protein; high KRT17 drives mTOR/S6K1 signalling and ribosome biogenesis, marking a proliferative, basal-like tumour phenotype with poorer outcomes in lung cancer
+- **ALDH3A1** (aldehyde dehydrogenase 3A1) — detoxifies lipid-peroxidation products from cigarette smoke; high expression marks a cancer stem-cell–like subpopulation in NSCLC and is associated with chemotherapy resistance
+- **CST3** (cystatin C) — endogenous cysteine-protease inhibitor; secreted by tumour cells to inhibit cathepsins in the extracellular space, promoting immune evasion and suppressing antigen presentation
+- **F3** (tissue factor / coagulation factor III) — initiates the extrinsic coagulation cascade; highly expressed on the surface of lung adenocarcinoma cells, activating PAR2–VEGF-A signalling to drive angiogenesis and metastatic dissemination
+- **IGFBP3** (insulin-like growth factor binding protein 3) — modulates IGF-1/IR signalling; in the lung cancer context high tumour IGFBP3 paradoxically associates with aggressive disease by sequestering IGF-1 in the pericellular space and activating nuclear import of integrin αVβ3
+- **LAMA3** (laminin subunit alpha-3) — basement membrane glycoprotein; loss of normal laminin architecture disrupts epithelial polarity and promotes invasive migration; aberrant isoforms are expressed in lung SCC/adenocarcinoma invasion fronts
+
+**Good-survival / low-risk enriched:**
+- **CTSH** (cathepsin H) — lysosomal cysteine protease; unlike cathepsins B/L, CTSH processes pro-surfactant protein B in alveolar type II cells, suggesting that residual normal lung epithelial function marks tumours with better differentiation and outcome
+
+*Together these converge on three biology themes: (1) **metabolic stress adaptation** (AKR1B10, G6PD, CBR3, ALDH3A1), (2) **ECM / microenvironment remodelling** (TIMP1, F3, LAMA3, CST3), and (3) **proteostasis / ER stress** (ERO1A, KRT17, IGFBP3) — a coherent programme of survival under hypoxic, nutrient-limited conditions.*
 
 ---
 
@@ -207,12 +218,25 @@ Both strategies use `keepX = 20` features per component, 2 DIABLO components. Pa
 
 ![BRCA DIABLO Loading Plot](../outputs/figures/brca_diablo_loading.png)
 
-*Top stage-predictive proteins in BRCA:*
-- **BCL2** (anti-apoptotic) — enriched in advanced stage; anti-apoptosis drives progression
-- **IGKV / IGHV** (immunoglobulin chains) — immune infiltration signature in advanced tumours
-- **IL6ST** (gp130 / IL-6 signalling co-receptor) — marks advanced stage; IL-6 pathway promotes EMT
-- **ACSL1** (fatty acid metabolism) — enriched in early-stage tumours
-- **FAM83B** (EGFR/KRAS signalling activator) — enriched in early-stage; downstream oncogene
+*Top stage-predictive proteins in BRCA (Component 1, Strategy A — separating Stage III advanced from Stage I/II early):*
+
+**Advanced stage (Stage III) enriched:**
+- **BCL2** (B-cell lymphoma 2) — canonical anti-apoptotic protein; t(14;18) translocation and BCL2 overexpression block intrinsic apoptosis and are associated with luminal B and more aggressive breast subtypes progressing to advanced stage
+- **IGKV1-27 / IGKV3D-15 / IGHV3-49 / IGHV5-51 / IGHV3-72 / IGHV2-26** (immunoglobulin kappa/heavy chain variable regions) — collectively represent tumour-infiltrating B-cell (TIL-B) activity; elevated TIL-B signatures in advanced breast tumours reflect antigen-driven immune responses to a larger mutational burden, and are independently prognostic in triple-negative and HER2+ subtypes
+- **IL6ST** (gp130, interleukin-6 signal transducer) — shared receptor subunit for IL-6, IL-11, and oncostatin M; activates JAK1/2–STAT3 and PI3K–Akt, driving epithelial-to-mesenchymal transition (EMT), angiogenesis, and lymph-node invasion in advanced breast disease
+- **CBX2** (chromobox protein 2) — polycomb repressive complex 1 (PRC1) component; transcriptionally silences tumour suppressors (BRCA1, CDKN2A) via H3K27me3 recognition; overexpression in advanced breast cancer correlates with high Ki-67 and ER-negative, aggressive histology
+- **SARDH** (sarcosine dehydrogenase) — mitochondrial enzyme in the sarcosine (N-methylglycine) / one-carbon metabolic cycle; elevated sarcosine supports enhanced methylation capacity and nucleotide synthesis in proliferating tumour cells; its enrichment in advanced-stage reflects heightened metabolic reprogramming
+- **SERPINA3** (alpha-1-antichymotrypsin) — serine protease inhibitor secreted by tumour-associated stroma; promotes tumour-cell invasion by modulating cathepsin G activity and is associated with lymph-node metastasis in breast cancer
+
+**Early stage (Stage I/II) enriched:**
+- **ACSL1** (acyl-CoA synthetase long chain family member 1) — activates long-chain fatty acids for β-oxidation; high ACSL1 in early-stage reflects intact oxidative mitochondrial metabolism characteristic of differentiated, less-aggressive luminal A tumours
+- **FAM83B** (family with sequence similarity 83 member B) — activates CRAF and promotes EGFR/KRAS downstream signalling; its enrichment in early-stage may reflect an oncogenic initiation event that is subsequently outcompeted by alternative drivers in Stage III
+- **PHGDH** (phosphoglycerate dehydrogenase) — catalyses the first step of the serine biosynthesis pathway; PHGDH is amplified on chromosome 1p12 in ~70% of ER-negative breast cancers; higher in early-stage here may reflect an early metabolic adaptation that precedes further genomic instability
+- **NAT1** (N-acetyltransferase 1) — acetylates arylamines in oestrogen metabolism; a canonical marker of luminal A (ER+) breast cancer; high NAT1 marks well-differentiated, oestrogen-driven early-stage tumours with favourable prognosis
+- **SCUBE2** (signal peptide CUB domain EGF-like protein 2) — co-receptor for Hedgehog and Wnt ligands; SCUBE2 downregulation is a validated molecular marker of tumours with metastatic potential; its enrichment in early-stage confirms that loss of SCUBE2 is a feature of Stage III progression
+- **RASAL1** (RAS protein activator like 1) — a RAS-GAP (GTPase-activating protein) that terminates RAS/MAPK signalling; functions as a tumour suppressor silenced by promoter methylation in multiple cancers; higher in early-stage reflects intact RAS-negative-feedback regulation
+
+*Biological themes: (1) **immune infiltration** (TIL-B / immunoglobulin chains) expanding with tumour progression, (2) **epigenetic silencing and polycomb remodelling** (CBX2) enabling transcriptional rewiring in Stage III, (3) **metabolic plasticity** (SARDH, PHGDH, ACSL1) shifting from oxidative to one-carbon/serine synthesis as tumours advance, and (4) **apoptosis / signalling dysregulation** (BCL2, IL6ST, RASAL1 loss) cumulatively eroding growth control.*
 
 ---
 
